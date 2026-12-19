@@ -2,4 +2,4 @@
 
 Meus projetos com dados agrícolas realistas de fazendas gaúchas fictícias com diferentes análises.
 
-PARA ACESSAR OS ARQUIVOS .pbix, CONTATAR OS MEIOS DE COMUNICAÇÃO PRESENTES NO CURRÍCULO DA AUTORA.
+Para acessar os arquivos .pbix editáveis, entre em contato pelos canais indicados no meu currículo ou LinkedIn.
